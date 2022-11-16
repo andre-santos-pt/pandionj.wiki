@@ -17,6 +17,9 @@
 - Add a folder named **lib**
 - Copy [javassist.jar](https://www.javassist.org) into it
 - Run the script **genjar.jardesc**, which will output **agent.jar**
+   - this JAR is used to instrument the launching of programs with the injection of a main method
+   - it should be rebuilt every time the agent code changes (otherwise, no changes are reflected)
+
 
 ## Launch
 On project **pt.iscte.pandionj**, *Run As > Eclipse Application*
